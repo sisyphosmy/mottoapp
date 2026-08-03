@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Motta - Gizlilik Politikası</title>
+<style>
+  :root {
+    --bg: #F6F4FB;
+    --card: #FFFFFF;
+    --border: #E4DEF5;
+    --text: #26215C;
+    --muted: #6B6591;
+    --accent: #7C5CFC;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.65;
+  }
+  .wrap {
+    max-width: 720px;
+    margin: 0 auto;
+    padding: 40px 20px 80px;
+  }
+  header {
+    margin-bottom: 32px;
+  }
+  header h1 {
+    font-size: 26px;
+    margin: 0 0 8px;
+  }
+  header p {
+    color: var(--muted);
+    font-size: 14px;
+    margin: 0;
+  }
+  .card {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 20px;
+    padding: 20px 24px;
+    margin-bottom: 18px;
+  }
+  .card h2 {
+    font-size: 15px;
+    margin: 0 0 10px;
+  }
+  .card p, .card li {
+    font-size: 14px;
+    color: var(--muted);
+    margin: 0 0 4px;
+  }
+  .card ul {
+    margin: 8px 0 0;
+    padding-left: 20px;
+  }
+  a { color: var(--accent); text-decoration: none; font-weight: 600; }
+  a:hover { text-decoration: underline; }
+  .highlight {
+    background: rgba(124, 92, 252, 0.08);
+    border-radius: 14px;
+    padding: 12px 16px;
+    font-size: 13.5px;
+    color: var(--text);
+  }
+  footer {
+    text-align: center;
+    color: var(--muted);
+    font-size: 12.5px;
+    margin-top: 40px;
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <h1>Motta — Gizlilik Politikası</h1>
+    <p>Son güncelleme: 03.08.2026</p>
+  </header>
+
+  <div class="card">
+    <h2>1. Toplanan Veriler</h2>
+    <p>Motta uygulamasını kullanırken şu verileri topluyoruz:</p>
+    <ul>
+      <li>Telefon numarası (kimlik doğrulama için)</li>
+      <li>Kullanıcı adı ve doğum tarihi (yaş doğrulaması için)</li>
+      <li>Cinsiyet bilgisi (eşleştirme tercihleri için)</li>
+      <li>Gönderdiğin metin mesajları</li>
+      <li>Uygulama içi etkinlikler (eşleşme geçmişi, oluşturduğun etkinlikler)</li>
+      <li>Cihaz ve teknik veriler (uygulama sürümü, işletim sistemi, bildirim token'ı)</li>
+    </ul>
+    <p class="highlight">Motta profil fotoğrafı, fotoğraf paylaşımı veya sesli mesaj gibi kimliğini ortaya çıkarabilecek medya toplamaz veya saklamaz — uygulama bilinçli olarak yalnızca metin tabanlı iletişime izin verir.</p>
+  </div>
+
+  <div class="card">
+    <h2>2. Verilerin Kullanım Amacı</h2>
+    <ul>
+      <li>Hesabını doğrulamak ve güvenliğini sağlamak</li>
+      <li>Seni uygun kişilerle eşleştirmek</li>
+      <li>Mesajlaşma ve sesli sohbet özelliklerini sunmak</li>
+      <li>Kötüye kullanımı, tacizi ve dolandırıcılığı önlemek</li>
+      <li>Uygulamayı geliştirmek ve hataları tespit etmek</li>
+    </ul>
+  </div>
+
+  <div class="card">
+    <h2>3. Analitik (Firebase Analytics)</h2>
+    <p>Uygulamayı nasıl kullandığınızı anlayabilmek için Firebase Analytics kullanılır; bu araç anonim, toplu kullanım istatistikleri toplar. Bu veriler kimliğinle doğrudan eşleştirilmez.</p>
+  </div>
+
+  <div class="card">
+    <h2>4. Bildirimler</h2>
+    <p>Mesaj, eşleşme ve etkinlik hatırlatmaları gönderebilmek için cihaz bildirim izni istenir ve Firebase Cloud Messaging (FCM) kullanılır. Bildirimleri uygulama içinden veya telefon ayarlarından kapatabilirsin.</p>
+  </div>
+
+  <div class="card">
+    <h2>5. Sesli Görüşmeler ve Sesli Odalar</h2>
+    <p><strong>Motta sesli aramaları ve sesli odalardaki konuşmaları kayıt altına almaz.</strong> Ses, iki cihaz arasında doğrudan (WebRTC teknolojisiyle) aktarılır; sunucularımızda saklanmaz.</p>
+  </div>
+
+  <div class="card">
+    <h2>6. Mesajların Saklanma Süresi</h2>
+    <p>Mesajlar ilgili sohbet veya hesap silinene kadar saklanır. Hesabını kalıcı olarak silersen, mesajların dahil tüm kişisel verilerin 30 gün içinde (yasal saklama zorunlulukları hariç) kalıcı olarak silinir.</p>
+  </div>
+
+  <div class="card">
+    <h2>7. Engelleme</h2>
+    <p>Bir kullanıcıyı engellediğinde, o kullanıcı artık profiline erişemez, sana yeniden ulaşamaz ve mesaj gönderemez.</p>
+  </div>
+
+  <div class="card">
+    <h2>8. Rapor ve Moderasyon Sistemi</h2>
+    <p>Rapor ettiğin içerikler ve kullanıcılar moderasyon ekibi tarafından incelenir; ihlal tespit edilirse ilgili hesap uyarılabilir veya kalıcı olarak yasaklanabilir.</p>
+  </div>
+
+  <div class="card">
+    <h2>9. Otomatik İçerik Denetimi</h2>
+    <p>Mesajların, uygunsuz/tacizkâr içeriği tespit etmek amacıyla otomatik bir filtre tarafından taranır — bu yalnızca güvenliğini sağlamak içindir.</p>
+  </div>
+
+  <div class="card">
+    <h2>10. Hesap Silme</h2>
+    <p>Hesabını sildiğinde 30 gün boyunca geri alınabilir durumda tutulur. Süre dolduğunda profilin, mesajların ve tüm kişisel verilerin kalıcı olarak silinir.</p>
+  </div>
+
+  <div class="card">
+    <h2>11. Veri Güvenliği</h2>
+    <p>Veriler Firebase (Google Cloud) altyapısında, sektör standardı şifreleme yöntemleriyle saklanır.</p>
+  </div>
+
+  <div class="card">
+    <h2>12. Yurt Dışına Veri Aktarımı</h2>
+    <p>Google Firebase kullanıldığı için veriler, Google'ın yurt dışında (örn. ABD ve AB) bulunan sunucularında işlenip saklanabilir. Bu aktarım KVKK'nın ilgili hükümlerine uygun şekilde gerçekleştirilir.</p>
+  </div>
+
+  <div class="card">
+    <h2>13. Çocukların Korunması</h2>
+    <p>Motta 18 yaş altındaki kişiler için tasarlanmamıştır. 18 yaşından küçük olduğu tespit edilen hesaplar bildirimde bulunulmaksızın kapatılabilir.</p>
+  </div>
+
+  <div class="card">
+    <h2>14. Verilerin Paylaşımı</h2>
+    <p>Kişisel veriler, yasal zorunluluk olmadıkça veya açık rızan olmadıkça üçüncü taraflarla paylaşılmaz. Anonim sohbetlerde karşı tarafa telefon numaran veya gerçek kimliğin asla gösterilmez.</p>
+  </div>
+
+  <div class="card">
+    <h2>15. Haklarınız (KVKK Kapsamında)</h2>
+    <p>6698 sayılı Kişisel Verilerin Korunması Kanunu uyarınca şu haklara sahipsin:</p>
+    <ul>
+      <li>Kişisel verilerinin işlenip işlenmediğini öğrenme</li>
+      <li>İşlenen verilerine ilişkin bilgi talep etme</li>
+      <li>Verilerinin silinmesini veya yok edilmesini isteme</li>
+      <li>Verilerinin bir kopyasını talep etme (veri taşınabilirliği)</li>
+    </ul>
+  </div>
+
+  <div class="card">
+    <h2>16. İletişim</h2>
+    <p>Gizlilikle ilgili sorularını, veri sahibi haklarına ilişkin taleplerini veya destek ihtiyaçlarını şu adrese iletebilirsin:</p>
+    <p><a href="mailto:mottoappdestek@gmail.com">mottoappdestek@gmail.com</a></p>
+  </div>
+
+  <footer>Motta &middot; Dert paylaştıkça azalır</footer>
+</div>
+</body>
+</html>
